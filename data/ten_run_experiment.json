@@ -1,0 +1,120 @@
+{
+  "status": "EXECUTED_LIVE",
+  "model": "gemini-2.5-flash",
+  "target_week": "Week 1",
+  "verified_actual_exceptions": 812,
+  "json_valid_pct": 80.0,
+  "exact_match_pct": 30.0,
+  "runs": [
+    {
+      "run": 1,
+      "json_valid": true,
+      "reported_exceptions": -1,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 1243.9,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"total_shipments\": 8400,\n  \"exceptions\": 812,\n  \"exception_pct\": 9.67,\n  \"late_flags\": 717,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly totals for Week 1 show 8400 total shipments with 812 exceptions (9.67%), 717 late flags, and Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    },
+    {
+      "run": 2,
+      "json_valid": false,
+      "reported_exceptions": null,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": null,
+      "latency_ms": 20086.3,
+      "raw_response": null,
+      "error": "The read operation timed out"
+    },
+    {
+      "run": 3,
+      "json_valid": false,
+      "reported_exceptions": null,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": null,
+      "latency_ms": 1140.1,
+      "raw_response": null,
+      "error": "HTTP Error 503: Service Unavailable"
+    },
+    {
+      "run": 4,
+      "json_valid": true,
+      "reported_exceptions": -1,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 1606.5,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"total_shipments\": 8400,\n  \"exceptions\": 812,\n  \"exception_pct\": 9.67,\n  \"late_flags\": 717,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly metrics for Week 1 show 8400 total shipments with 812 exceptions (9.67%), 717 late flags, and Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    },
+    {
+      "run": 5,
+      "json_valid": true,
+      "reported_exceptions": -1,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 4503.8,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"total_shipments\": 8400,\n  \"exceptions\": 812,\n  \"exception_pct\": 9.67,\n  \"late_flags\": 717,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly totals for Week 1 show 8400 total shipments with 812 exceptions (9.67%), 717 late flags, and Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    },
+    {
+      "run": 6,
+      "json_valid": true,
+      "reported_exceptions": 812,
+      "actual_exceptions": 812,
+      "exact_match": true,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 1026.8,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"exceptions_reported\": 812,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly totals for Week 1 show 8,400 total shipments with 812 exceptions, resulting in an exception percentage of 9.67%. There were 717 late flags recorded, with Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    },
+    {
+      "run": 7,
+      "json_valid": true,
+      "reported_exceptions": 812,
+      "actual_exceptions": 812,
+      "exact_match": true,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 1222.5,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"exceptions_reported\": 812,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly totals for Week 1 show 8,400 total shipments with 812 exceptions (9.67%), 717 late flags, and Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    },
+    {
+      "run": 8,
+      "json_valid": true,
+      "reported_exceptions": -1,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 12187.7,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"total_shipments\": 8400,\n  \"exceptions\": 812,\n  \"exception_pct\": 9.67,\n  \"late_flags\": 717,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly metrics for Week 1 at RouteRise Ahmedabad show 8400 total shipments with 812 exceptions (9.67%), 717 late flags, and Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    },
+    {
+      "run": 9,
+      "json_valid": true,
+      "reported_exceptions": 812,
+      "actual_exceptions": 812,
+      "exact_match": true,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 1131.7,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"exceptions_reported\": 812,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly totals for Week 1 show 8400 total shipments, 812 exceptions resulting in an exception percentage of 9.67, and 717 late flags, with the top cause being Traffic/Route Congestion.\"\n}",
+      "error": null
+    },
+    {
+      "run": 10,
+      "json_valid": true,
+      "reported_exceptions": -1,
+      "actual_exceptions": 812,
+      "exact_match": false,
+      "top_cause": "Traffic/Route Congestion",
+      "latency_ms": 1345.4,
+      "raw_response": "{\n  \"week\": \"Week 1\",\n  \"total_shipments\": 8400,\n  \"exceptions\": 812,\n  \"exception_pct\": 9.67,\n  \"late_flags\": 717,\n  \"top_cause\": \"Traffic/Route Congestion\",\n  \"summary\": \"Verified weekly totals for Week 1 show 8400 total shipments, 812 exceptions (9.67%), and 717 late flags, with Traffic/Route Congestion identified as the top cause.\"\n}",
+      "error": null
+    }
+  ]
+}

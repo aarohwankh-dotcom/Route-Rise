@@ -1,0 +1,992 @@
+{
+  "validation": {
+    "valid": true,
+    "total_rows": 33600,
+    "missing_columns": [],
+    "duplicates": 0,
+    "missing_values": 0,
+    "invalid_dates": 0,
+    "invalid_sla": 0,
+    "invalid_zones": 0,
+    "late_recomputed_mismatches": 0
+  },
+  "overview": {
+    "total_shipments": 33600,
+    "total_exceptions": 3490,
+    "exception_pct": 10.39,
+    "late_shipments": 3072,
+    "sla_breach_pct": 9.14,
+    "sla_compliance_pct": 90.86
+  },
+  "daily_7days": [
+    {
+      "date": "2026-11-02",
+      "total": 1200,
+      "exceptions": 101,
+      "late_flags": 90,
+      "exception_pct": 8.42,
+      "late_pct": 7.5,
+      "top_cause": "Traffic/Route Congestion",
+      "top_cause_count": 32
+    },
+    {
+      "date": "2026-11-03",
+      "total": 1200,
+      "exceptions": 107,
+      "late_flags": 89,
+      "exception_pct": 8.92,
+      "late_pct": 7.42,
+      "top_cause": "Traffic/Route Congestion",
+      "top_cause_count": 35
+    },
+    {
+      "date": "2026-11-04",
+      "total": 1200,
+      "exceptions": 126,
+      "late_flags": 111,
+      "exception_pct": 10.5,
+      "late_pct": 9.25,
+      "top_cause": "Traffic/Route Congestion",
+      "top_cause_count": 40
+    },
+    {
+      "date": "2026-11-05",
+      "total": 1200,
+      "exceptions": 114,
+      "late_flags": 99,
+      "exception_pct": 9.5,
+      "late_pct": 8.25,
+      "top_cause": "Traffic/Route Congestion",
+      "top_cause_count": 39
+    },
+    {
+      "date": "2026-11-06",
+      "total": 1200,
+      "exceptions": 132,
+      "late_flags": 122,
+      "exception_pct": 11.0,
+      "late_pct": 10.17,
+      "top_cause": "Traffic/Route Congestion",
+      "top_cause_count": 35
+    },
+    {
+      "date": "2026-11-07",
+      "total": 1200,
+      "exceptions": 110,
+      "late_flags": 98,
+      "exception_pct": 9.17,
+      "late_pct": 8.17,
+      "top_cause": "Address/Contact Issue",
+      "top_cause_count": 30
+    },
+    {
+      "date": "2026-11-08",
+      "total": 1200,
+      "exceptions": 122,
+      "late_flags": 108,
+      "exception_pct": 10.17,
+      "late_pct": 9.0,
+      "top_cause": "Traffic/Route Congestion",
+      "top_cause_count": 40
+    }
+  ],
+  "weekly_4weeks": [
+    {
+      "week": "Week 1",
+      "total": 8400,
+      "exceptions": 812,
+      "late_flags": 717,
+      "exception_pct": 9.67,
+      "late_pct": 8.54,
+      "top_cause": "Traffic/Route Congestion",
+      "cause_pcts": {
+        "Weather/Waterlogging": 6.4,
+        "Traffic/Route Congestion": 30.4,
+        "Customer Unavailable": 16.1,
+        "Vehicle Breakdown": 7.6,
+        "Address/Contact Issue": 23.4,
+        "Hub Sorting Delay": 16.0
+      }
+    },
+    {
+      "week": "Week 2",
+      "total": 8400,
+      "exceptions": 832,
+      "late_flags": 725,
+      "exception_pct": 9.9,
+      "late_pct": 8.63,
+      "top_cause": "Traffic/Route Congestion",
+      "cause_pcts": {
+        "Address/Contact Issue": 21.0,
+        "Hub Sorting Delay": 19.4,
+        "Traffic/Route Congestion": 28.0,
+        "Customer Unavailable": 16.0,
+        "Weather/Waterlogging": 9.0,
+        "Vehicle Breakdown": 6.6
+      }
+    },
+    {
+      "week": "Week 3",
+      "total": 8400,
+      "exceptions": 841,
+      "late_flags": 740,
+      "exception_pct": 10.01,
+      "late_pct": 8.81,
+      "top_cause": "Traffic/Route Congestion",
+      "cause_pcts": {
+        "Traffic/Route Congestion": 31.9,
+        "Hub Sorting Delay": 17.6,
+        "Address/Contact Issue": 20.0,
+        "Customer Unavailable": 12.8,
+        "Weather/Waterlogging": 9.3,
+        "Vehicle Breakdown": 8.4
+      }
+    },
+    {
+      "week": "Week 4",
+      "total": 8400,
+      "exceptions": 1005,
+      "late_flags": 890,
+      "exception_pct": 11.96,
+      "late_pct": 10.6,
+      "top_cause": "Traffic/Route Congestion",
+      "cause_pcts": {
+        "Weather/Waterlogging": 23.3,
+        "Address/Contact Issue": 15.3,
+        "Hub Sorting Delay": 14.4,
+        "Traffic/Route Congestion": 32.1,
+        "Customer Unavailable": 9.6,
+        "Vehicle Breakdown": 5.3
+      }
+    }
+  ],
+  "zones": [
+    {
+      "zone": "Bopal",
+      "total": 4149,
+      "exceptions": 413,
+      "late": 372,
+      "exception_pct": 9.95
+    },
+    {
+      "zone": "Maninagar",
+      "total": 4177,
+      "exceptions": 426,
+      "late": 374,
+      "exception_pct": 10.2
+    },
+    {
+      "zone": "Naroda GIDC",
+      "total": 4213,
+      "exceptions": 463,
+      "late": 404,
+      "exception_pct": 10.99
+    },
+    {
+      "zone": "Navrangpura",
+      "total": 4050,
+      "exceptions": 412,
+      "late": 355,
+      "exception_pct": 10.17
+    },
+    {
+      "zone": "Prahladnagar",
+      "total": 4277,
+      "exceptions": 457,
+      "late": 396,
+      "exception_pct": 10.69
+    },
+    {
+      "zone": "SG Highway",
+      "total": 4247,
+      "exceptions": 446,
+      "late": 402,
+      "exception_pct": 10.5
+    },
+    {
+      "zone": "Satellite",
+      "total": 4221,
+      "exceptions": 412,
+      "late": 358,
+      "exception_pct": 9.76
+    },
+    {
+      "zone": "Vastrapur",
+      "total": 4266,
+      "exceptions": 461,
+      "late": 411,
+      "exception_pct": 10.81
+    }
+  ],
+  "causes": [
+    {
+      "cause": "Traffic/Route Congestion",
+      "count": 1071,
+      "pct": 30.7
+    },
+    {
+      "cause": "Address/Contact Issue",
+      "count": 687,
+      "pct": 19.7
+    },
+    {
+      "cause": "Hub Sorting Delay",
+      "count": 584,
+      "pct": 16.7
+    },
+    {
+      "cause": "Customer Unavailable",
+      "count": 468,
+      "pct": 13.4
+    },
+    {
+      "cause": "Weather/Waterlogging",
+      "count": 439,
+      "pct": 12.6
+    },
+    {
+      "cause": "Vehicle Breakdown",
+      "count": 241,
+      "pct": 6.9
+    }
+  ],
+  "audit_35": {
+    "execution_mode": "OFFLINE_FALLBACK",
+    "note": "Evaluated using explicit rule comparison on test_cases_35.csv (Offline Fallback; set GEMINI_API_KEY for live LLM audit).",
+    "summary": {
+      "Correct": 34,
+      "Partly correct": 1
+    },
+    "cases": [
+      {
+        "case_no": 1,
+        "shipment_id": "SHP-AMD-20261109-0056",
+        "zone": "Navrangpura",
+        "tracking_note": "BRTS corridor diversion near Navrangpura caused 45-min transit hold.",
+        "ground_truth": "Traffic/Route Congestion",
+        "predicted": "Traffic/Route Congestion",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 2,
+        "shipment_id": "SHP-AMD-20261106-0752",
+        "zone": "Naroda GIDC",
+        "tracking_note": "Rider delayed at Naroda GIDC circle due to peak-hour traffic bottleneck; rerouting.",
+        "ground_truth": "Traffic/Route Congestion",
+        "predicted": "Traffic/Route Congestion",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 3,
+        "shipment_id": "SHP-AMD-20261105-0842",
+        "zone": "Bopal",
+        "tracking_note": "Heavy rain flooded SG Highway underpass causing severe traffic jam; rider stuck 2 hrs.",
+        "ground_truth": "Traffic/Route Congestion",
+        "predicted": "Weather/Waterlogging",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Partly correct"
+      },
+      {
+        "case_no": 4,
+        "shipment_id": "SHP-AMD-20261119-1002",
+        "zone": "Naroda GIDC",
+        "tracking_note": "BRTS corridor diversion near Naroda GIDC caused 45-min transit hold.",
+        "ground_truth": "Traffic/Route Congestion",
+        "predicted": "Traffic/Route Congestion",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 5,
+        "shipment_id": "SHP-AMD-20261114-1026",
+        "zone": "Navrangpura",
+        "tracking_note": "BRTS corridor diversion near Navrangpura caused 45-min transit hold.",
+        "ground_truth": "Traffic/Route Congestion",
+        "predicted": "Traffic/Route Congestion",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 6,
+        "shipment_id": "SHP-AMD-20261124-0594",
+        "zone": "Bopal",
+        "tracking_note": "Incomplete landmark details for Bopal drop; recipient unreachable on first call.",
+        "ground_truth": "Address/Contact Issue",
+        "predicted": "Address/Contact Issue",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 7,
+        "shipment_id": "SHP-AMD-20261124-0600",
+        "zone": "Bopal",
+        "tracking_note": "Incomplete landmark details for Bopal drop; recipient unreachable on first call.",
+        "ground_truth": "Address/Contact Issue",
+        "predicted": "Address/Contact Issue",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 8,
+        "shipment_id": "SHP-AMD-20261103-0362",
+        "zone": "Satellite",
+        "tracking_note": "Pin code mismatch between Satellite manifest and gate entry; held for clarification.",
+        "ground_truth": "Address/Contact Issue",
+        "predicted": "Address/Contact Issue",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 9,
+        "shipment_id": "SHP-AMD-20261105-1196",
+        "zone": "Navrangpura",
+        "tracking_note": "Gate security refused entry as recipient phone off; unclear [REDACTED_ADDRESS] in Bopal.",
+        "ground_truth": "Address/Contact Issue",
+        "predicted": "Address/Contact Issue",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 10,
+        "shipment_id": "SHP-AMD-20261103-0510",
+        "zone": "Prahladnagar",
+        "tracking_note": "Pin code mismatch between Prahladnagar manifest and gate entry; held for clarification.",
+        "ground_truth": "Address/Contact Issue",
+        "predicted": "Address/Contact Issue",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 11,
+        "shipment_id": "SHP-AMD-20261123-0968",
+        "zone": "Maninagar",
+        "tracking_note": "Heavy downpour in Maninagar sector slowed two-wheeler dispatch.",
+        "ground_truth": "Weather/Waterlogging",
+        "predicted": "Weather/Waterlogging",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 12,
+        "shipment_id": "SHP-AMD-20261129-0374",
+        "zone": "Maninagar",
+        "tracking_note": "Localized waterlogging near Maninagar underpass; van halted for safety.",
+        "ground_truth": "Weather/Waterlogging",
+        "predicted": "Weather/Waterlogging",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 13,
+        "shipment_id": "SHP-AMD-20261129-0736",
+        "zone": "Prahladnagar",
+        "tracking_note": "Localized waterlogging near Prahladnagar underpass; van halted for safety.",
+        "ground_truth": "Weather/Waterlogging",
+        "predicted": "Weather/Waterlogging",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 14,
+        "shipment_id": "SHP-AMD-20261126-0131",
+        "zone": "Vastrapur",
+        "tracking_note": "Stormwater drainage [REDACTED_ADDRESS] at Vastrapur junction delayed afternoon run.",
+        "ground_truth": "Weather/Waterlogging",
+        "predicted": "Weather/Waterlogging",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 15,
+        "shipment_id": "SHP-AMD-20261119-0419",
+        "zone": "Naroda GIDC",
+        "tracking_note": "Stormwater drainage [REDACTED_ADDRESS] at Naroda GIDC junction delayed afternoon run.",
+        "ground_truth": "Weather/Waterlogging",
+        "predicted": "Weather/Waterlogging",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 16,
+        "shipment_id": "SHP-AMD-20261122-0372",
+        "zone": "Satellite",
+        "tracking_note": "Late linehaul arrival from Sanand hub delayed Satellite morning sortation.",
+        "ground_truth": "Hub Sorting Delay",
+        "predicted": "Hub Sorting Delay",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 17,
+        "shipment_id": "SHP-AMD-20261106-1073",
+        "zone": "Naroda GIDC",
+        "tracking_note": "Late linehaul arrival from Sanand hub delayed Naroda GIDC morning sortation.",
+        "ground_truth": "Hub Sorting Delay",
+        "predicted": "Hub Sorting Delay",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 18,
+        "shipment_id": "SHP-AMD-20261102-0483",
+        "zone": "Satellite",
+        "tracking_note": "Parcel missorted at Ahmedabad Central Hub; re-bagged for Satellite afternoon wave.",
+        "ground_truth": "Hub Sorting Delay",
+        "predicted": "Hub Sorting Delay",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 19,
+        "shipment_id": "SHP-AMD-20261112-0554",
+        "zone": "Maninagar",
+        "tracking_note": "Barcode scan unreadable at Maninagar spoke; manual manifest re-entry required.",
+        "ground_truth": "Hub Sorting Delay",
+        "predicted": "Hub Sorting Delay",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 20,
+        "shipment_id": "SHP-AMD-20261113-0090",
+        "zone": "Satellite",
+        "tracking_note": "Van battery low near Naroda; parcel re-sorted to evening backup van.",
+        "ground_truth": "Hub Sorting Delay",
+        "predicted": "Hub Sorting Delay",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 21,
+        "shipment_id": "SHP-AMD-20261104-0074",
+        "zone": "Prahladnagar",
+        "tracking_note": "Delivery van tyre puncture near Prahladnagar; load transferred to backup tempo.",
+        "ground_truth": "Vehicle Breakdown",
+        "predicted": "Vehicle Breakdown",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 22,
+        "shipment_id": "SHP-AMD-20261121-0571",
+        "zone": "Naroda GIDC",
+        "tracking_note": "EV battery thermal warning on Naroda GIDC route; awaiting replacement rider.",
+        "ground_truth": "Vehicle Breakdown",
+        "predicted": "Vehicle Breakdown",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 23,
+        "shipment_id": "SHP-AMD-20261124-0655",
+        "zone": "Satellite",
+        "tracking_note": "Minor clutch fault on Satellite feeder van; 70-min recovery delay.",
+        "ground_truth": "Vehicle Breakdown",
+        "predicted": "Vehicle Breakdown",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 24,
+        "shipment_id": "SHP-AMD-20261125-0316",
+        "zone": "Bopal",
+        "tracking_note": "EV battery thermal warning on Bopal route; awaiting replacement rider.",
+        "ground_truth": "Vehicle Breakdown",
+        "predicted": "Vehicle Breakdown",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 25,
+        "shipment_id": "SHP-AMD-20261107-0674",
+        "zone": "Navrangpura",
+        "tracking_note": "Delivery van tyre puncture near Navrangpura; load transferred to backup tempo.",
+        "ground_truth": "Vehicle Breakdown",
+        "predicted": "Vehicle Breakdown",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 26,
+        "shipment_id": "SHP-AMD-20261119-0003",
+        "zone": "Vastrapur",
+        "tracking_note": "Premises locked at Vastrapur delivery point; recipient requested evening re-attempt.",
+        "ground_truth": "Customer Unavailable",
+        "predicted": "Customer Unavailable",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 27,
+        "shipment_id": "SHP-AMD-20261106-1197",
+        "zone": "Vastrapur",
+        "tracking_note": "Security gate denied entry without prior OTP at Vastrapur complex.",
+        "ground_truth": "Customer Unavailable",
+        "predicted": "Customer Unavailable",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 28,
+        "shipment_id": "SHP-AMD-20261106-0364",
+        "zone": "Satellite",
+        "tracking_note": "Security gate denied entry without prior OTP at Satellite complex.",
+        "ground_truth": "Customer Unavailable",
+        "predicted": "Customer Unavailable",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 29,
+        "shipment_id": "SHP-AMD-20261111-0149",
+        "zone": "Prahladnagar",
+        "tracking_note": "Premises locked at Prahladnagar delivery point; recipient requested evening re-attempt.",
+        "ground_truth": "Customer Unavailable",
+        "predicted": "Customer Unavailable",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 30,
+        "shipment_id": "SHP-AMD-20261113-1071",
+        "zone": "Navrangpura",
+        "tracking_note": "Office closed for local holiday in Navrangpura; parcel returned to hub.",
+        "ground_truth": "Customer Unavailable",
+        "predicted": "Customer Unavailable",
+        "verified_late_flag": 1,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 31,
+        "shipment_id": "SHP-AMD-20261113-0477",
+        "zone": "Satellite",
+        "tracking_note": "Delivered on schedule at Satellite hub.",
+        "ground_truth": "None",
+        "predicted": "None",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 32,
+        "shipment_id": "SHP-AMD-20261123-0317",
+        "zone": "Maninagar",
+        "tracking_note": "Dispatched and POD captured within SLA at Maninagar.",
+        "ground_truth": "None",
+        "predicted": "None",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 33,
+        "shipment_id": "SHP-AMD-20261106-0305",
+        "zone": "Vastrapur",
+        "tracking_note": "Delivered on schedule at Vastrapur hub.",
+        "ground_truth": "None",
+        "predicted": "None",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 34,
+        "shipment_id": "SHP-AMD-20261104-0089",
+        "zone": "SG Highway",
+        "tracking_note": "Dispatched and POD captured within SLA at SG Highway.",
+        "ground_truth": "None",
+        "predicted": "None",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      },
+      {
+        "case_no": 35,
+        "shipment_id": "SHP-AMD-20261113-0802",
+        "zone": "Satellite",
+        "tracking_note": "Standard transit completed at Satellite.",
+        "ground_truth": "None",
+        "predicted": "None",
+        "verified_late_flag": 0,
+        "policy_pass": true,
+        "execution_mode": "OFFLINE_FALLBACK",
+        "score": "Correct"
+      }
+    ]
+  },
+  "ten_run_experiment": {
+    "status": "NOT_EXECUTED",
+    "reason": "GEMINI_API_KEY environment variable is not configured. Live 10-run LLM experiment was not executed; no synthetic LLM runs were fabricated.",
+    "target_week": "Week 1",
+    "verified_actual_exceptions": 812,
+    "runs": []
+  },
+  "sample_rows": [
+    {
+      "shipment_id": "SHP-AMD-20261102-0001",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Bopal",
+      "sla_hours": "24",
+      "actual_hours": "14",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at Bopal."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0002",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Maninagar",
+      "sla_hours": "24",
+      "actual_hours": "19",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Maninagar."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0003",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "SG Highway",
+      "sla_hours": "24",
+      "actual_hours": "21",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at SG Highway."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0004",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Vastrapur",
+      "sla_hours": "24",
+      "actual_hours": "19",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Vastrapur hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0005",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Prahladnagar",
+      "sla_hours": "24",
+      "actual_hours": "21",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Prahladnagar hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0006",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Naroda GIDC",
+      "sla_hours": "48",
+      "actual_hours": "56",
+      "late_flag": "1",
+      "is_exception": "1",
+      "ground_truth_cause": "Weather/Waterlogging",
+      "tracking_note": "Localized waterlogging near Naroda GIDC underpass; van halted for safety."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0007",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "SG Highway",
+      "sla_hours": "48",
+      "actual_hours": "38",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at SG Highway hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0008",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Vastrapur",
+      "sla_hours": "48",
+      "actual_hours": "47",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at Vastrapur."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0009",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Bopal",
+      "sla_hours": "24",
+      "actual_hours": "18",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Bopal."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0010",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Vastrapur",
+      "sla_hours": "24",
+      "actual_hours": "17",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Vastrapur."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0011",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Bopal",
+      "sla_hours": "24",
+      "actual_hours": "14",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Bopal hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0012",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Vastrapur",
+      "sla_hours": "24",
+      "actual_hours": "16",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Vastrapur."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0013",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Naroda GIDC",
+      "sla_hours": "24",
+      "actual_hours": "35",
+      "late_flag": "1",
+      "is_exception": "1",
+      "ground_truth_cause": "Traffic/Route Congestion",
+      "tracking_note": "Heavy commercial vehicle congestion on SG-Ring Road approach to Naroda GIDC."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0014",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Maninagar",
+      "sla_hours": "48",
+      "actual_hours": "41",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Maninagar hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0015",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Naroda GIDC",
+      "sla_hours": "24",
+      "actual_hours": "14",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at Naroda GIDC."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0016",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Satellite",
+      "sla_hours": "48",
+      "actual_hours": "56",
+      "late_flag": "1",
+      "is_exception": "1",
+      "ground_truth_cause": "Traffic/Route Congestion",
+      "tracking_note": "Rider delayed at Satellite circle due to peak-hour traffic bottleneck; rerouting."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0017",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Prahladnagar",
+      "sla_hours": "24",
+      "actual_hours": "19",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at Prahladnagar."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0018",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Satellite",
+      "sla_hours": "48",
+      "actual_hours": "41",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Satellite hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0019",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Bopal",
+      "sla_hours": "48",
+      "actual_hours": "39",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at Bopal."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0020",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Satellite",
+      "sla_hours": "24",
+      "actual_hours": "23",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Satellite."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0021",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Prahladnagar",
+      "sla_hours": "48",
+      "actual_hours": "45",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Prahladnagar."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0022",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Navrangpura",
+      "sla_hours": "24",
+      "actual_hours": "17",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Navrangpura hub."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0023",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Prahladnagar",
+      "sla_hours": "48",
+      "actual_hours": "38",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Dispatched and POD captured within SLA at Prahladnagar."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0024",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Vastrapur",
+      "sla_hours": "48",
+      "actual_hours": "41",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Standard transit completed at Vastrapur."
+    },
+    {
+      "shipment_id": "SHP-AMD-20261102-0025",
+      "date": "2026-11-02",
+      "week": "Week 1",
+      "zone": "Navrangpura",
+      "sla_hours": "24",
+      "actual_hours": "15",
+      "late_flag": "0",
+      "is_exception": "0",
+      "ground_truth_cause": "None",
+      "tracking_note": "Delivered on schedule at Navrangpura hub."
+    }
+  ]
+}

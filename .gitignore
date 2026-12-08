@@ -1,0 +1,8 @@
+.env
+demo-ui/node_modules/
+__pycache__/
+*.pyc
+.DS_Store
+data/live_cause_report.html
+data/report.html
+data/presentation.html
