@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-Builds RouteRise_CaseStudy_125_Presentation.pdf — Exact 10-Slide Academic Deck
-with ITM Skills University & School of Future Tech branding, Aaroh Wankhade
-(ID: 150096726175, Batch 2025-2029 Sem II), architecture/workflow SVG,
-and actual RouteRise 2.0 UI screenshot on Slide 7.
+Builds RouteRise_CaseStudy_125_Presentation.pdf in a bold Swiss/editorial pitch-deck
+style inspired by the user's reference, using the RouteRise 2.0 color palette
+(#18181B Obsidian, #F4F3EF Alabaster, #FDE047 Sun-Yellow, #10B981 Emerald).
 """
 
 import json
@@ -27,213 +26,407 @@ HTML = f"""<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>RouteRise 2.0 — 10-Slide Presentation</title>
+<title>RouteRise 2.0 — Editorial 10-Slide Deck</title>
 <style>
   @page {{ size: 13.333in 7.5in; margin: 0; }}
   * {{ box-sizing: border-box; }}
-  body {{ margin: 0; font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif; color: #0f172a; background: #fff; }}
-  .slide {{
-    width: 13.333in; height: 7.5in; padding: 0.46in 0.62in;
-    page-break-after: always; display: flex; flex-direction: column; justify-content: space-between;
+  body {{
+    margin: 0;
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter", sans-serif;
+    background: #18181B;
+    color: #F4F3EF;
   }}
-  .dark {{ background: linear-gradient(135deg, #0A0D12 0%, #151B24 100%); color: #F8FAFC; }}
-  .top {{ display: flex; justify-content: space-between; align-items: center; border-bottom: 2px solid #e2e8f0; padding-bottom: 8px; }}
-  .dark .top {{ border-bottom-color: rgba(255,255,255,0.14); }}
-  .pill {{ background: #10B981; color: #0A0D12; font-size: 9.5pt; font-weight: 800; padding: 4px 12px; border-radius: 999px; }}
-  .brand {{ font-size: 9.5pt; font-weight: 700; color: #991b1b; }}
-  .dark .brand {{ color: #FDE047; }}
-  h1 {{ font-size: 22pt; font-weight: 800; margin: 8px 0 4px; letter-spacing: -0.02em; }}
-  .dark h1 {{ font-size: 30pt; color: #F8FAFC; }}
-  .sub {{ font-size: 12.5pt; color: #475569; margin-bottom: 12px; }}
-  .dark .sub {{ color: #94A3B8; font-size: 14.5pt; }}
-  .grid2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 18px; flex: 1; align-items: stretch; }}
-  .grid3 {{ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 15px; flex: 1; }}
-  .card {{ background: #f8fafc; border: 1px solid #cbd5e1; border-radius: 14px; padding: 16px; }}
-  .card h3 {{ margin: 0 0 8px; font-size: 12.5pt; color: #0f172a; }}
-  .card p, .card li {{ font-size: 10.5pt; line-height: 1.42; margin: 4px 0; }}
-  table {{ width: 100%; border-collapse: collapse; font-size: 10pt; }}
-  th, td {{ border: 1px solid #cbd5e1; padding: 7px 9px; text-align: left; }}
-  th {{ background: #0f172a; color: #fff; }}
-  .foot {{ display: flex; justify-content: space-between; font-size: 9pt; color: #64748b; border-top: 1px solid #e2e8f0; padding-top: 7px; }}
-  .dark .foot {{ border-top-color: rgba(255,255,255,0.12); color: #94A3B8; }}
-  code {{ font-family: "SF Mono", Menlo, monospace; font-size: 9.5pt; background: #e2e8f0; padding: 1px 4px; border-radius: 4px; color: #0f172a; }}
+  .slide {{
+    width: 13.333in;
+    height: 7.5in;
+    padding: 0.48in 0.65in;
+    page-break-after: always;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    position: relative;
+    overflow: hidden;
+  }}
+  .s-dark {{ background: radial-gradient(circle at 80% 20%, #27272A 0%, #141416 65%, #09090B 100%); color: #F4F3EF; }}
+  .s-light {{ background: #F4F3EF; color: #18181B; }}
+  .s-yellow {{ background: #FDE047; color: #18181B; }}
+  .s-emerald {{ background: #064E3B; color: #ECFDF5; }}
+
+  .topbar {{
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 9pt; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+    opacity: 0.78;
+  }}
+  .foot {{
+    display: flex; justify-content: space-between; align-items: center;
+    font-size: 8.5pt; font-weight: 600; opacity: 0.65;
+    border-top: 1px solid currentColor; padding-top: 8px;
+  }}
+
+  .hero-num {{
+    font-size: 136pt;
+    font-weight: 900;
+    line-height: 0.85;
+    letter-spacing: -0.05em;
+    margin: 0;
+  }}
+  .h-title {{
+    font-size: 38pt;
+    font-weight: 800;
+    line-height: 1.05;
+    letter-spacing: -0.03em;
+    margin: 0;
+  }}
+  .h-sub {{
+    font-size: 14pt;
+    font-weight: 500;
+    opacity: 0.78;
+    margin-top: 10px;
+  }}
+
+  .spec-list {{ display: flex; flex-direction: column; gap: 16px; }}
+  .spec-item {{
+    border-bottom: 1px solid rgba(255,255,255,0.22);
+    padding-bottom: 10px;
+    font-size: 14pt;
+    font-weight: 600;
+    display: flex;
+    justify-content: space-between;
+  }}
+  .s-light .spec-item {{ border-bottom-color: rgba(24,24,27,0.2); }}
+
+  .grid2 {{ display: grid; grid-template-columns: 1fr 1fr; gap: 32px; align-items: center; flex: 1; }}
+  .grid3 {{ display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 20px; align-items: stretch; flex: 1; margin: 22px 0; }}
+
+  .card-dark {{
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.12);
+    border-radius: 20px;
+    padding: 22px;
+  }}
+  .card-light {{
+    background: #FFFFFF;
+    border: 1px solid rgba(24,24,27,0.08);
+    border-radius: 20px;
+    padding: 22px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+  }}
+  table {{ width: 100%; border-collapse: collapse; font-size: 10.5pt; }}
+  th, td {{ padding: 10px 12px; text-align: left; border-bottom: 1px solid rgba(255,255,255,0.14); }}
+  .s-light th, .s-light td {{ border-bottom-color: rgba(24,24,27,0.12); }}
+  th {{ font-size: 9pt; text-transform: uppercase; letter-spacing: 0.06em; opacity: 0.7; }}
+  code {{ font-family: "SF Mono", Menlo, monospace; font-size: 9.5pt; background: rgba(253,224,71,0.22); padding: 2px 6px; border-radius: 4px; }}
 </style>
 </head>
 <body>
 
-<!-- SLIDE 1: PROJECT INTRODUCTION -->
-<div class="slide dark">
-  <div class="top">
-    <span class="pill">01 • PROJECT INTRODUCTION</span>
-    <span class="brand">ITM SKILLS UNIVERSITY &bull; SCHOOL OF FUTURE TECH</span>
+<!-- SLIDE 1: BOLD EDITORIAL COVER -->
+<div class="slide s-dark">
+  <div class="topbar">
+    <span>ITM SKILLS UNIVERSITY &bull; SCHOOL OF FUTURE TECH</span>
+    <span>CASE STUDY #125 • VARIANT E</span>
   </div>
   <div style="margin:auto 0;">
-    <h1>RouteRise 2.0: Zero-Trust Shipment<br>Exception &amp; Customer Update Workflow</h1>
-    <div class="sub">Case Study #125 (Variant E) — RouteRise Logistics, Ahmedabad &bull; AI Tools &amp; Prompt Engineering (Sem II)</div>
-    <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:26px;">
-      <div style="background:#1E293B;padding:14px;border-radius:12px;"><div style="font-size:9pt;color:#94A3B8;">CITY &amp; SCALE</div><div style="font-size:13.5pt;font-weight:800;margin-top:4px;">Ahmedabad<br>1,200 / day</div></div>
-      <div style="background:#1E293B;padding:14px;border-radius:12px;"><div style="font-size:9pt;color:#94A3B8;">SYNTHETIC DATA</div><div style="font-size:13.5pt;font-weight:800;margin-top:4px;">4 Weeks (28 Days)<br>{OV['total_shipments']:,} Records</div></div>
-      <div style="background:#1E293B;padding:14px;border-radius:12px;"><div style="font-size:9pt;color:#94A3B8;">SPECIAL REQ.</div><div style="font-size:13.5pt;font-weight:800;margin-top:4px;">10-Run Weekly<br>Reliability Test</div></div>
-      <div style="background:#1E293B;padding:14px;border-radius:12px;"><div style="font-size:9pt;color:#94A3B8;">STUDENT &amp; BATCH</div><div style="font-size:13.5pt;font-weight:800;margin-top:4px;">Aaroh Wankhade<br>ID: 150096726175 (2025–29)</div></div>
+    <div style="font-size:12pt;font-weight:700;color:#FDE047;letter-spacing:0.12em;margin-bottom:10px;">ROUTERISE LOGISTICS • AHMEDABAD</div>
+    <div class="h-title" style="font-size:44pt;">Zero-Trust Shipment<br>Exception &amp; Customer<br>Update Workflow.</div>
+    <div class="h-sub">AI Tools &amp; Prompt Engineering (Sem II) — Aaroh Wankhade • Roll No: 150096726175 • Batch 2025–2029</div>
+  </div>
+  <div class="foot">
+    <span>1,200 Shipments / Day &bull; 33,600 Synthetic Records</span>
+    <span>01 / 10</span>
+  </div>
+</div>
+
+<!-- SLIDE 2: MASSIVE SCALE & THE PROBLEM -->
+<div class="slide s-light">
+  <div class="topbar">
+    <span>02 • THE PROBLEM WE ARE SOLVING</span>
+    <span>MANUAL EXCEPTION REPORTING</span>
+  </div>
+  <div class="grid2">
+    <div>
+      <div class="hero-num" style="color:#18181B;">1,200</div>
+      <div style="font-size:18pt;font-weight:800;margin-top:8px;">Shipments every single day.</div>
+      <div class="h-sub" style="font-size:12.5pt;">Staff manually read unstructured tracking notes, count delays, and write customer updates — causing late reports, miscounts, and risky ETA promises.</div>
+    </div>
+    <div class="spec-list">
+      <div class="spec-item"><span>Manual Triage Time</span><span style="color:#EF4444;">~105 min / day</span></div>
+      <div class="spec-item"><span>Counting Risk</span><span>116 vs 114 mismatch</span></div>
+      <div class="spec-item"><span>ETA Hallucination</span><span>False delivery promises</span></div>
+      <div class="spec-item"><span>Privacy Risk</span><span>Customer PII exposure</span></div>
     </div>
   </div>
-  <div class="foot"><span>ITM Skills University • B.Tech CSE 2025–2029 • Semester II</span><span>Slide 1 of 10</span></div>
+  <div class="foot">
+    <span>Aaroh Wankhade (150096726175) • ITM Skills University</span>
+    <span>02 / 10</span>
+  </div>
 </div>
 
-<!-- SLIDE 2: PROBLEM BEING SOLVED -->
-<div class="slide">
-  <div class="top"><span class="pill">02 • PROBLEM STATEMENT</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>Manual Shipment Exception Reporting</h1><div class="sub">Operations staff manually read raw tracking notes for 1,200 shipments/day</div></div>
+<!-- SLIDE 3: OFFICIAL CASE PARAMETERS & SCALE (WORLD/NETWORK STYLE) -->
+<div class="slide s-emerald">
+  <div class="topbar">
+    <span>03 • OFFICIAL CASE PARAMETERS</span>
+    <span>VARIANT E — AHMEDABAD</span>
+  </div>
   <div class="grid2">
-    <div class="card"><h3>Operational Pain Points</h3><ul><li><strong>Manual Reading:</strong> ~120 daily exceptions read one-by-one.</li><li><strong>Unstructured Notes:</strong> Free-text delays across 8 Ahmedabad zones.</li><li><strong>Late Reporting:</strong> Daily summaries miss management SLAs.</li></ul></div>
-    <div class="card" style="border-left:5px solid #EF4444;"><h3>Data &amp; Communication Risks</h3><ul><li><strong>Calculation Mismatches:</strong> Reported totals don't match shipment logs.</li><li><strong>Hallucinated ETAs:</strong> Promising unsupported delivery times to customers.</li><li><strong>PII Exposure:</strong> Risk of leaking names, phones, or addresses.</li></ul></div>
+    <div>
+      <div style="font-size:12pt;font-weight:700;color:#FDE047;margin-bottom:6px;">28 DAYS &times; 1,200 SHIPMENTS/DAY</div>
+      <div class="hero-num" style="font-size:108pt;color:#FFFFFF;">33,600</div>
+      <div style="font-size:16pt;font-weight:700;margin-top:10px;color:#A7F3D0;">Total Synthetic Records Verified</div>
+      <div style="margin-top:18px;display:inline-block;background:#FFFFFF;color:#064E3B;padding:10px 16px;border-radius:12px;font-weight:800;font-size:11.5pt;">
+        Business Question: Do week-on-week summaries stay consistent?
+      </div>
+    </div>
+    <div class="spec-list">
+      <div class="spec-item"><span>City &amp; Hubs</span><span>Ahmedabad (8 Zones)</span></div>
+      <div class="spec-item"><span>Free-Tier Tools</span><span>Gemini 2.5 Flash vs ChatGPT</span></div>
+      <div class="spec-item"><span>Reliability Test</span><span>10 Weekly Prompt Runs</span></div>
+      <div class="spec-item"><span>Audit Target</span><span>&ge; 30 Scored Test Cases</span></div>
+    </div>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 2 of 10</span></div>
+  <div class="foot">
+    <span>Case Study #125 • School of Future Tech</span>
+    <span>03 / 10</span>
+  </div>
 </div>
 
-<!-- SLIDE 3: OFFICIAL CASE PARAMETERS & OBJECTIVES -->
-<div class="slide">
-  <div class="top"><span class="pill">03 • CASE PARAMETERS &amp; OBJECTIVES</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>Understanding Case Study #125 (Variant E)</h1><div class="sub">Business Question: "Do week-on-week summaries stay consistent?"</div></div>
-  <div class="grid2">
-    <table>
-      <tr><th>Parameter</th><th>Specification</th></tr>
-      <tr><td>City &amp; Scale</td><td>Ahmedabad — 1,200 shipments/day</td></tr>
-      <tr><td>Input Data</td><td>4 weeks synthetic data (33,600 rows)</td></tr>
-      <tr><td>Tools to Compare</td><td>2 Free-Tier Tools (Gemini vs ChatGPT)</td></tr>
-      <tr><td>Special Req.</td><td>Run weekly prompt 10 times</td></tr>
-    </table>
-    <div class="card"><h3>Core Objectives</h3><ul><li>Problem Canvas &amp; 4-Stage Workflow Map.</li><li>6-Block Prompt Library &amp; Prompt Chaining.</li><li>Spreadsheet &amp; Python Verification Gate.</li><li>35-Case Audit, 10-Run Reliability &amp; Responsible AI.</li></ul></div>
+<!-- SLIDE 4: OUR SOLUTION — ZERO-TRUST ARITHMETIC (SUN-YELLOW BOLD) -->
+<div class="slide s-yellow">
+  <div class="topbar">
+    <span>04 • PROPOSED SOLUTION</span>
+    <span>ZERO-TRUST ARITHMETIC ARCHITECTURE</span>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 3 of 10</span></div>
-</div>
-
-<!-- SLIDE 4: PROPOSED SOLUTION & ZERO-TRUST ARITHMETIC -->
-<div class="slide">
-  <div class="top"><span class="pill">04 • PROPOSED SOLUTION</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>Zero-Trust Arithmetic Architecture</h1><div class="sub">AI understands language; Python &amp; Excel verify the math; Operations Manager approves</div></div>
-  <div class="grid3">
-    <div class="card" style="border-top:4px solid #38BDF8;"><h3>1. AI (Semantic)</h3><p>Reads redacted tracking notes, classifies delay causes into fixed categories, and drafts structured JSON summaries &amp; customer emails.</p></div>
-    <div class="card" style="border-top:4px solid #10B981;"><h3>2. Python &amp; Excel (Math)</h3><p>Independently recalculates every count, percentage, and <code>actual &gt; sla</code> late flag, blocking any <code>MISMATCH</code>.</p></div>
-    <div class="card" style="border-top:4px solid #F59E0B;"><h3>3. Ops Manager (HITL)</h3><p>Reviews verified totals and policy-checked customer updates before dispatching via Mail App (<code>aarohwankh@gmail.com</code>).</p></div>
+  <div style="margin:auto 0;">
+    <div class="h-title" style="font-size:40pt;max-width:10.5in;">You don't trust an LLM to do math.<br>You let AI read language, and Python verify every number.</div>
+    <div class="grid3" style="margin-top:28px;">
+      <div class="card-light">
+        <div style="font-size:10pt;font-weight:800;color:#0284C7;">01 • AI (SEMANTIC)</div>
+        <h3 style="margin:6px 0;">Understand Notes</h3>
+        <p style="font-size:11pt;margin:0;color:#52525B;">Classifies redacted notes into fixed causes and drafts structured JSON summaries &amp; SMS updates.</p>
+      </div>
+      <div class="card-light">
+        <div style="font-size:10pt;font-weight:800;color:#059669;">02 • PYTHON &amp; EXCEL (MATH)</div>
+        <h3 style="margin:6px 0;">Verify Every Count</h3>
+        <p style="font-size:11pt;margin:0;color:#52525B;">Recalculates counts, percentages, and <code>actual &gt; sla</code> flags, blocking any mismatch.</p>
+      </div>
+      <div class="card-light" style="background:#18181B;color:#FFFFFF;">
+        <div style="font-size:10pt;font-weight:800;color:#FDE047;">03 • OPS MANAGER (HITL)</div>
+        <h3 style="margin:6px 0;color:#FFFFFF;">Approve &amp; Send</h3>
+        <p style="font-size:11pt;margin:0;color:#A1A1AA;">Human-in-the-Loop review before dispatching customer updates via Mail App.</p>
+      </div>
+    </div>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 4 of 10</span></div>
+  <div class="foot">
+    <span>Aaroh Wankhade (150096726175) • RouteRise 2.0</span>
+    <span>04 / 10</span>
+  </div>
 </div>
 
 <!-- SLIDE 5: SYSTEM ARCHITECTURE & TECH STACK -->
-<div class="slide">
-  <div class="top"><span class="pill">05 • SYSTEM ARCHITECTURE</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>Technology Stack &amp; Data Flow</h1><div class="sub">Clearly distinguishing Live Gemini 2.5 Flash mode from Offline Deterministic Fallback</div></div>
-  <div class="grid2">
-    <div class="card"><h3>End-to-End Pipeline</h3><p>Synthetic CSV &rarr; Python Backend &rarr; Schema &amp; PII Redaction &rarr; Gemini 2.5 Flash / Offline Fallback (P1 JSON) &rarr; Python/Excel Recompute Gate &rarr; P2 Summary &amp; P3 Update &rarr; Ops Manager HITL &rarr; PDF Report &amp; Mail App.</p></div>
-    <table>
-      <tr><th>Layer</th><th>Technology</th></tr>
-      <tr><td>Backend &amp; Gates</td><td>Python 3 (<code>server.py</code>, <code>routerise_pipeline.py</code>)</td></tr>
-      <tr><td>Verification</td><td><code>openpyxl</code> Excel Formulas + Python Recompute</td></tr>
-      <tr><td>AI Engine</td><td>Gemini 2.5 Flash (via <code>.env</code>) + Offline Fallback</td></tr>
-      <tr><td>Frontend UI</td><td>React 18 + Vite + Framer Motion Command Center</td></tr>
-    </table>
+<div class="slide s-dark">
+  <div class="topbar">
+    <span>05 • SYSTEM ARCHITECTURE</span>
+    <span>END-TO-END STACK</span>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 5 of 10</span></div>
+  <div class="grid2">
+    <div>
+      <div class="h-title" style="font-size:32pt;">Modular, Auditable Stack.</div>
+      <div class="h-sub" style="font-size:12.5pt;">Live Gemini 2.5 Flash mode (via <code>.env</code>) cleanly separated from Offline Deterministic Fallback mode.</div>
+      <div class="spec-list" style="margin-top:24px;">
+        <div class="spec-item"><span>Ingestion &amp; PII Gate</span><span>Python 3 (<code>server.py</code>)</span></div>
+        <div class="spec-item"><span>AI Triage Engine</span><span>Gemini 2.5 Flash + Fallback</span></div>
+        <div class="spec-item"><span>Deterministic Gate</span><span>Python + Excel Formulas</span></div>
+        <div class="spec-item"><span>Command Center UI</span><span>React 18 + Framer Motion</span></div>
+      </div>
+    </div>
+    <div class="card-dark">
+      <div style="font-size:10pt;font-weight:800;color:#FDE047;margin-bottom:12px;">DATA FLOW &amp; INTERFACE CONTRACTS</div>
+      <p style="font-size:11.5pt;line-height:1.6;color:#E4E4E7;margin:0;">
+        1. Synthetic CSV (33,600 rows)<br>
+        &rarr; 2. Schema, Dup &amp; PII Redaction Gate<br>
+        &rarr; 3. Prompt P1 Classification (JSON)<br>
+        &rarr; 4. Python / Excel Match Gate<br>
+        &rarr; 5. Prompt P2 Summary &amp; P3 Customer Draft<br>
+        &rarr; 6. Ops Manager HITL &amp; Mail Dispatch
+      </p>
+    </div>
+  </div>
+  <div class="foot">
+    <span>ITM Skills University • School of Future Tech</span>
+    <span>05 / 10</span>
+  </div>
 </div>
 
-<!-- SLIDE 6: FOUR-STAGE WORKFLOW -->
-<div class="slide">
-  <div class="top"><span class="pill">06 • FOUR-STAGE WORKFLOW</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>Four-Stage Workflow with Validation &amp; HITL Gates</h1><div class="sub">Start/End (ovals), Process (rectangles), Decision Gate (diamond), Human-Review (hexagon)</div></div>
+<!-- SLIDE 6: FOUR-STAGE WORKFLOW DIAGRAM -->
+<div class="slide s-light">
+  <div class="topbar">
+    <span>06 • FOUR-STAGE WORKFLOW</span>
+    <span>VALIDATION GATES &amp; HUMAN CHECKPOINT</span>
+  </div>
+  <div>
+    <div class="h-title" style="font-size:28pt;">Four-Stage Workflow with Zero-Trust Gates</div>
+  </div>
   <div style="flex:1;display:flex;align-items:center;justify-content:center;">
-    <svg viewBox="0 0 760 140" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:sans-serif;border:1px solid #cbd5e1;border-radius:12px;padding:12px;background:#f8fafc;">
-      <rect x="6" y="42" width="76" height="44" rx="22" fill="#f1f5f9" stroke="#334155" stroke-width="1.5"/>
-      <text x="44" y="61" font-size="8.5" font-weight="700" text-anchor="middle">START</text>
-      <text x="44" y="73" font-size="7.2" text-anchor="middle" fill="#475569">1,200/d CSV</text>
-      <line x1="82" y1="64" x2="102" y2="64" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
-      <rect x="104" y="36" width="114" height="56" rx="6" fill="#eff6ff" stroke="#1d4ed8" stroke-width="1.5"/>
-      <text x="161" y="54" font-size="8.5" font-weight="700" text-anchor="middle" fill="#1e3a8a">1. Synthetic Data</text>
-      <text x="161" y="66" font-size="7.5" text-anchor="middle" fill="#1e40af">&amp; PII Redact Gate</text>
-      <line x1="218" y1="64" x2="238" y2="64" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
-      <rect x="240" y="36" width="114" height="56" rx="6" fill="#fefce8" stroke="#ca8a04" stroke-width="1.5"/>
-      <text x="297" y="54" font-size="8.5" font-weight="700" text-anchor="middle" fill="#854d0e">2. AI Summarise</text>
-      <text x="297" y="66" font-size="7.5" text-anchor="middle" fill="#a16207">P1 JSON Contract</text>
-      <line x1="354" y1="64" x2="374" y2="64" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
-      <polygon points="424,24 474,64 424,104 374,64" fill="#fef2f2" stroke="#b91c1c" stroke-width="1.5"/>
-      <text x="424" y="61" font-size="8" font-weight="700" text-anchor="middle" fill="#991b1b">3. Verify</text>
-      <text x="424" y="72" font-size="7" text-anchor="middle" fill="#991b1b">Match?</text>
-      <path d="M424,104 L424,126 L297,126 L297,94" fill="none" stroke="#b91c1c" stroke-width="1.2" stroke-dasharray="3,2" marker-end="url(#arrRed)"/>
-      <text x="360" y="136" font-size="7.2" font-weight="700" text-anchor="middle" fill="#b91c1c">NO (MISMATCH: Block)</text>
-      <line x1="474" y1="64" x2="498" y2="64" stroke="#15803d" stroke-width="1.5" marker-end="url(#arr)"/>
-      <text x="486" y="56" font-size="7" font-weight="700" text-anchor="middle" fill="#15803d">YES</text>
-      <polygon points="512,36 594,36 608,64 594,92 512,92 498,64" fill="#f0fdf4" stroke="#15803d" stroke-width="1.5"/>
-      <text x="553" y="57" font-size="8.2" font-weight="700" text-anchor="middle" fill="#14532d">Human Review</text>
-      <text x="553" y="69" font-size="7.2" text-anchor="middle" fill="#166534">Ops Manager HITL</text>
-      <line x1="608" y1="64" x2="628" y2="64" stroke="#334155" stroke-width="1.5" marker-end="url(#arr)"/>
-      <rect x="630" y="38" width="124" height="52" rx="22" fill="#f1f5f9" stroke="#0f172a" stroke-width="1.5"/>
-      <text x="692" y="58" font-size="8.2" font-weight="700" text-anchor="middle">4. END: Verified</text>
-      <text x="692" y="70" font-size="7.2" text-anchor="middle" fill="#334155">PDF Report &amp; Mail</text>
+    <svg viewBox="0 0 760 140" width="100%" xmlns="http://www.w3.org/2000/svg" style="font-family:sans-serif;border:1px solid #cbd5e1;border-radius:18px;padding:16px;background:#FFFFFF;">
+      <rect x="6" y="42" width="76" height="44" rx="22" fill="#18181B" stroke="#18181B" stroke-width="1.5"/>
+      <text x="44" y="61" font-size="8.5" font-weight="700" text-anchor="middle" fill="#FDE047">START</text>
+      <text x="44" y="73" font-size="7.2" text-anchor="middle" fill="#E4E4E7">1,200/d CSV</text>
+      <line x1="82" y1="64" x2="102" y2="64" stroke="#18181B" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="104" y="36" width="114" height="56" rx="8" fill="#EFF6FF" stroke="#1D4ED8" stroke-width="1.5"/>
+      <text x="161" y="54" font-size="8.5" font-weight="700" text-anchor="middle" fill="#1E3A8A">1. Synthetic Data</text>
+      <text x="161" y="66" font-size="7.5" text-anchor="middle" fill="#1E40AF">&amp; PII Redact Gate</text>
+      <line x1="218" y1="64" x2="238" y2="64" stroke="#18181B" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="240" y="36" width="114" height="56" rx="8" fill="#FEFCE8" stroke="#CA8A04" stroke-width="1.5"/>
+      <text x="297" y="54" font-size="8.5" font-weight="700" text-anchor="middle" fill="#854D0E">2. AI Summarise</text>
+      <text x="297" y="66" font-size="7.5" text-anchor="middle" fill="#A16207">P1 JSON Contract</text>
+      <line x1="354" y1="64" x2="374" y2="64" stroke="#18181B" stroke-width="1.5" marker-end="url(#arr)"/>
+      <polygon points="424,24 474,64 424,104 374,64" fill="#FEF2F2" stroke="#B91C1C" stroke-width="1.5"/>
+      <text x="424" y="61" font-size="8" font-weight="700" text-anchor="middle" fill="#991B1B">3. Verify</text>
+      <text x="424" y="72" font-size="7" text-anchor="middle" fill="#991B1B">Match?</text>
+      <path d="M424,104 L424,126 L297,126 L297,94" fill="none" stroke="#B91C1C" stroke-width="1.3" stroke-dasharray="3,2" marker-end="url(#arrRed)"/>
+      <text x="360" y="136" font-size="7.2" font-weight="700" text-anchor="middle" fill="#B91C1C">NO (MISMATCH: Block)</text>
+      <line x1="474" y1="64" x2="498" y2="64" stroke="#059669" stroke-width="1.5" marker-end="url(#arr)"/>
+      <text x="486" y="56" font-size="7" font-weight="700" text-anchor="middle" fill="#059669">YES</text>
+      <polygon points="512,36 594,36 608,64 594,92 512,92 498,64" fill="#ECFDF5" stroke="#059669" stroke-width="1.5"/>
+      <text x="553" y="57" font-size="8.2" font-weight="700" text-anchor="middle" fill="#065F46">Human Review</text>
+      <text x="553" y="69" font-size="7.2" text-anchor="middle" fill="#047857">Ops Manager HITL</text>
+      <line x1="608" y1="64" x2="628" y2="64" stroke="#18181B" stroke-width="1.5" marker-end="url(#arr)"/>
+      <rect x="630" y="38" width="124" height="52" rx="22" fill="#18181B" stroke="#18181B" stroke-width="1.5"/>
+      <text x="692" y="58" font-size="8.2" font-weight="700" text-anchor="middle" fill="#10B981">4. END: Verified</text>
+      <text x="692" y="70" font-size="7.2" text-anchor="middle" fill="#E4E4E7">PDF Report &amp; Mail</text>
       <defs>
-        <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#334155"/></marker>
-        <marker id="arrRed" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#b91c1c"/></marker>
+        <marker id="arr" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#18181B"/></marker>
+        <marker id="arrRed" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0,0 L6,3 L0,6 Z" fill="#B91C1C"/></marker>
       </defs>
     </svg>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 6 of 10</span></div>
-</div>
-
-<!-- SLIDE 7: LIVE WORKING PROJECT DEMONSTRATION -->
-<div class="slide">
-  <div class="top"><span class="pill">07 • LIVE PROJECT DEMONSTRATION</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>RouteRise 2.0 Command Center (http://127.0.0.1:8765)</h1><div class="sub">Actual live application screenshot — 6 functional sections, live PDF report &amp; Mail dispatch</div></div>
-  <div style="flex:1;display:flex;align-items:center;justify-content:center;overflow:hidden;">
-    <img src="file://{UI_IMG}" style="max-height:4.7in;border-radius:12px;border:1px solid #cbd5e1;box-shadow:0 10px 30px rgba(0,0,0,0.12);" />
+  <div class="foot">
+    <span>Aaroh Wankhade (150096726175) • Case Study #125</span>
+    <span>06 / 10</span>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 7 of 10</span></div>
 </div>
 
-<!-- SLIDE 8: PROMPT ENGINEERING -->
-<div class="slide">
-  <div class="top"><span class="pill">08 • PROMPT ENGINEERING</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>6 Building Blocks, P1/P2/P3 &amp; Prompt Chaining</h1><div class="sub">Role, Context, Task, Constraints (negative), Examples, Strict JSON Format + [PLACEHOLDERS]</div></div>
+<!-- SLIDE 7: LIVE DEMONSTRATION (ACTUAL UI SCREENSHOT) -->
+<div class="slide s-dark">
+  <div class="topbar">
+    <span>07 • LIVE PROJECT DEMONSTRATION</span>
+    <span>HTTP://127.0.0.1:8765</span>
+  </div>
+  <div style="display:flex;justify-content:space-between;align-items:flex-end;">
+    <div class="h-title" style="font-size:26pt;">RouteRise 2.0 Command Center</div>
+    <div style="font-size:11pt;color:#FDE047;font-weight:700;">6 Functional Modules &bull; Live PDF &amp; Mail Dispatch</div>
+  </div>
+  <div style="flex:1;display:flex;align-items:center;justify-content:center;margin:8px 0;">
+    <img src="file://{UI_IMG}" style="max-height:4.9in;border-radius:16px;border:1px solid rgba(255,255,255,0.18);box-shadow:0 20px 50px rgba(0,0,0,0.5);" />
+  </div>
+  <div class="foot">
+    <span>Aaroh Wankhade (150096726175) • Live Viva Demo</span>
+    <span>07 / 10</span>
+  </div>
+</div>
+
+<!-- SLIDE 8: PROMPT ENGINEERING (6 BLOCKS + P1/P2/P3) -->
+<div class="slide s-light">
+  <div class="topbar">
+    <span>08 • PROMPT ENGINEERING</span>
+    <span>6 BUILDING BLOCKS &amp; CHAINING</span>
+  </div>
+  <div>
+    <div class="h-title" style="font-size:28pt;">Three Modular Prompts. Strict JSON Contracts.</div>
+    <div class="h-sub" style="font-size:12pt;">Role &bull; Context &bull; Task &bull; Constraints (Negative) &bull; Examples &bull; Format + <code>[PLACEHOLDERS]</code></div>
+  </div>
   <div class="grid3">
-    <div class="card"><h3>P1: Exception Classifier</h3><p>Maps <code>[SHIPMENT_COUNT]</code> notes to 6 fixed causes + None. <strong>Negative constraint:</strong> Never invent new causes; weather-precedence rule.</p></div>
-    <div class="card"><h3>P2: Summary Generator</h3><p>Receives <code>[VERIFIED_JSON_STATS]</code> from Python/Excel. <strong>Negative constraint:</strong> Never alter or recalculate any verified number.</p></div>
-    <div class="card"><h3>P3: Customer Drafter</h3><p>Drafts 2-sentence update for <code>[SHIPMENT_ID]</code>. <strong>Negative constraint:</strong> Never promise unverified ETAs or include PII.</p></div>
-  </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 8 of 10</span></div>
-</div>
-
-<!-- SLIDE 9: TESTING, VALIDATION & RESULTS -->
-<div class="slide">
-  <div class="top"><span class="pill">09 • TESTING &amp; VALIDATION</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div><h1>35-Case Audit, 10-Run Status &amp; Weekly Consistency</h1><div class="sub">Independently verified metrics + honest separation of Offline Fallback vs. Live Gemini</div></div>
-  <div class="grid2">
-    <table>
-      <tr><th>Week</th><th>Shipments</th><th>Exceptions</th><th>Exc %</th><th>Late Flags</th></tr>
-      <tr><td>Week 1</td><td>{W[0]['total']:,}</td><td>{W[0]['exceptions']:,}</td><td>{W[0]['exception_pct']}%</td><td>{W[0]['late_flags']:,}</td></tr>
-      <tr><td>Week 2</td><td>{W[1]['total']:,}</td><td>{W[1]['exceptions']:,}</td><td>{W[1]['exception_pct']}%</td><td>{W[1]['late_flags']:,}</td></tr>
-      <tr><td>Week 3</td><td>{W[2]['total']:,}</td><td>{W[2]['exceptions']:,}</td><td>{W[2]['exception_pct']}%</td><td>{W[2]['late_flags']:,}</td></tr>
-      <tr><td>Week 4</td><td>{W[3]['total']:,}</td><td>{W[3]['exceptions']:,}</td><td>{W[3]['exception_pct']}%</td><td>{W[3]['late_flags']:,}</td></tr>
-    </table>
-    <div class="card"><h3>Audit &amp; Fault-Injection Results</h3><ul><li><strong>35-Case Audit (Offline Fallback):</strong> 34 Correct, 1 Partly correct, 0 Wrong.</li><li><strong>10-Run Live LLM:</strong> Recorded as <code>NOT_EXECUTED</code> without an active <code>AIza...</code> key (never fabricated).</li><li><strong>Fault Gates:</strong> +2 drift (&rarr; <code>MISMATCH</code>), ETA hallucination, and PII leaks are all blocked.</li></ul></div>
-  </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • RouteRise Case Study #125</span><span>Slide 9 of 10</span></div>
-</div>
-
-<!-- SLIDE 10: RESPONSIBLE AI, SYLLABUS MAPPING & CONCLUSION -->
-<div class="slide dark">
-  <div class="top"><span class="pill">10 • RESPONSIBLE AI, SYLLABUS &amp; CONCLUSION</span><span class="brand">ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span></div>
-  <div style="margin:auto 0;">
-    <h1>Responsible AI, CO1–CO5 &amp; Conclusion</h1>
-    <div class="grid2" style="margin-top:16px;">
-      <div style="background:#1E293B;padding:18px;border-radius:14px;">
-        <h3 style="color:#FDE047;margin-top:0;">Syllabus Mapping (CO1–CO5)</h3>
-        <p style="font-size:10.5pt;line-height:1.5;"><strong>CO1:</strong> Gemini vs ChatGPT tool selection.<br><strong>CO2:</strong> 6-block P1/P2/P3 prompt chaining.<br><strong>CO3:</strong> Python/Excel/React &amp; PDF reports.<br><strong>CO4:</strong> 4-stage Input &rarr; AI &rarr; Gate &rarr; Output.<br><strong>CO5:</strong> PII redaction, ETA gate &amp; HITL.</p>
-      </div>
-      <div style="background:#1E293B;padding:18px;border-radius:14px;border-left:4px solid #10B981;">
-        <h3 style="color:#10B981;margin-top:0;">Business Question &amp; Go Decision</h3>
-        <p style="font-size:10.5pt;line-height:1.5;">Weeks 1–3 stay consistent (9.67%–10.01%) while Week 4 surfaces a real 11.96% spike. <strong>Decision: GO</strong> with mandatory Python/Excel verification and Operations Manager HITL approval.</p>
-      </div>
+    <div class="card-light" style="background:#FEF08A;">
+      <div style="font-size:10pt;font-weight:800;">P1 • CLASSIFIER (v1.2)</div>
+      <h3 style="margin:6px 0;">Cause Extraction</h3>
+      <p style="font-size:10.5pt;">Maps <code>[SHIPMENT_COUNT]</code> notes to 6 fixed causes + None. <strong>Negative:</strong> Never invent categories; weather-precedence rule.</p>
+    </div>
+    <div class="card-light" style="background:#BBF7D0;">
+      <div style="font-size:10pt;font-weight:800;">P2 • SUMMARY (v1.2)</div>
+      <h3 style="margin:6px 0;">Verified Reporting</h3>
+      <p style="font-size:10.5pt;">Uses <code>[VERIFIED_JSON_STATS]</code> from Python/Excel. <strong>Negative:</strong> Never alter or recalculate verified figures.</p>
+    </div>
+    <div class="card-light" style="background:#BAE6FD;">
+      <div style="font-size:10pt;font-weight:800;">P3 • CUSTOMER SMS (v1.2)</div>
+      <h3 style="margin:6px 0;">Safe Communication</h3>
+      <p style="font-size:10.5pt;">Drafts 2-sentence update for <code>[SHIPMENT_ID]</code>. <strong>Negative:</strong> Never promise unverified ETAs or leak PII.</p>
     </div>
   </div>
-  <div class="foot"><span>Aaroh Wankhade (150096726175) • B.Tech CSE 2025–2029 (Sem II)</span><span>Slide 10 of 10</span></div>
+  <div class="foot">
+    <span>Aaroh Wankhade (150096726175) • Case Study #125</span>
+    <span>08 / 10</span>
+  </div>
+</div>
+
+<!-- SLIDE 9: TESTING & VALIDATION (BOLD BAR CHART + STATS) -->
+<div class="slide s-dark">
+  <div class="topbar">
+    <span>09 • TESTING &amp; VALIDATION</span>
+    <span>4-WEEK CONSISTENCY &amp; AUDIT</span>
+  </div>
+  <div class="grid2">
+    <div>
+      <div style="font-size:11pt;color:#FDE047;font-weight:700;margin-bottom:8px;">WEEKLY EXCEPTION RATES (33,600 RECORDS)</div>
+      <div style="display:flex;align-items:flex-end;gap:20px;height:260px;padding-top:20px;border-bottom:1px solid rgba(255,255,255,0.2);">
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;">
+          <div style="font-size:11pt;font-weight:800;margin-bottom:6px;">{W[0]['exception_pct']}%</div>
+          <div style="width:100%;height:68%;background:#FFFFFF;border-radius:8px 8px 0 0;"></div>
+          <div style="font-size:10pt;margin-top:8px;color:#A1A1AA;">Wk 1</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;">
+          <div style="font-size:11pt;font-weight:800;margin-bottom:6px;">{W[1]['exception_pct']}%</div>
+          <div style="width:100%;height:71%;background:#FFFFFF;border-radius:8px 8px 0 0;"></div>
+          <div style="font-size:10pt;margin-top:8px;color:#A1A1AA;">Wk 2</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;">
+          <div style="font-size:11pt;font-weight:800;margin-bottom:6px;">{W[2]['exception_pct']}%</div>
+          <div style="width:100%;height:73%;background:#FFFFFF;border-radius:8px 8px 0 0;"></div>
+          <div style="font-size:10pt;margin-top:8px;color:#A1A1AA;">Wk 3</div>
+        </div>
+        <div style="flex:1;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;height:100%;">
+          <div style="font-size:11pt;font-weight:800;color:#FDE047;margin-bottom:6px;">{W[3]['exception_pct']}%</div>
+          <div style="width:100%;height:92%;background:#FDE047;border-radius:8px 8px 0 0;"></div>
+          <div style="font-size:10pt;margin-top:8px;color:#FDE047;font-weight:700;">Wk 4</div>
+        </div>
+      </div>
+    </div>
+    <div class="spec-list">
+      <div class="spec-item"><span>35-Case Audit (Offline)</span><span style="color:#10B981;">34 Correct • 1 Partly</span></div>
+      <div class="spec-item"><span>10-Run Live LLM</span><span style="color:#FDE047;">NOT_EXECUTED (No AIza key)</span></div>
+      <div class="spec-item"><span>+2 Drift Fault Gate</span><span style="color:#EF4444;">MISMATCH Blocked</span></div>
+      <div class="spec-item"><span>SLA Compliance</span><span>{OV['sla_compliance_pct']}% Verified</span></div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Aaroh Wankhade (150096726175) • RouteRise 2.0</span>
+    <span>09 / 10</span>
+  </div>
+</div>
+
+<!-- SLIDE 10: RESPONSIBLE AI, SYLLABUS & CONCLUSION -->
+<div class="slide s-light">
+  <div class="topbar">
+    <span>10 • RESPONSIBLE AI, SYLLABUS &amp; CONCLUSION</span>
+    <span>ITM SKILLS UNIVERSITY • SCHOOL OF FUTURE TECH</span>
+  </div>
+  <div class="grid2">
+    <div>
+      <div style="font-size:11pt;font-weight:800;color:#059669;letter-spacing:0.08em;">GO WITH HITL APPROVAL</div>
+      <div class="h-title" style="font-size:32pt;margin-top:6px;">Consistent, Verifiable,<br>and Human-Safe.</div>
+      <div class="h-sub" style="font-size:12pt;">Weeks 1–3 stay steady (9.67%–10.01%) while Week 4 surfaces a real 11.96% weather spike. Zero-PII redaction + Mail App HITL keeps customers safe.</div>
+    </div>
+    <div class="spec-list">
+      <div class="spec-item"><span>CO1 • Tool Selection</span><span>Gemini 2.5 Flash vs ChatGPT</span></div>
+      <div class="spec-item"><span>CO2 • Prompt Engineering</span><span>6-Block P1/P2/P3 Chain</span></div>
+      <div class="spec-item"><span>CO3 • AI Applications</span><span>PDF Reports &amp; React UI</span></div>
+      <div class="spec-item"><span>CO4 • AI Workflows</span><span>4-Stage Verified Pipeline</span></div>
+      <div class="spec-item"><span>CO5 • Responsible AI</span><span>PII Gate, ETA Gate &amp; HITL</span></div>
+    </div>
+  </div>
+  <div class="foot">
+    <span>Aaroh Wankhade • ID: 150096726175 • B.Tech CSE 2025–2029 (Sem II)</span>
+    <span>10 / 10</span>
+  </div>
 </div>
 
 </body>
@@ -247,4 +440,4 @@ subprocess.run([
     CHROME, "--headless", "--disable-gpu", "--no-pdf-header-footer",
     f"--print-to-pdf={PDF_PATH}", HTML_PATH
 ], check=True)
-print(f"Generated 10-Slide Presentation PDF -> {PDF_PATH}")
+print(f"Generated Editorial 10-Slide Presentation PDF -> {PDF_PATH}")
