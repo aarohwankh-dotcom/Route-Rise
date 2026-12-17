@@ -1,0 +1,36 @@
+shipment_id,date,week,zone,sla_hours,actual_hours,late_flag,is_exception,ground_truth_cause,tracking_note
+SHP-AMD-20261109-0056,2026-11-09,Week 2,Navrangpura,24,23,0,1,Traffic/Route Congestion,BRTS corridor diversion near Navrangpura caused 45-min transit hold.
+SHP-AMD-20261106-0752,2026-11-06,Week 1,Naroda GIDC,24,40,1,1,Traffic/Route Congestion,Rider delayed at Naroda GIDC circle due to peak-hour traffic bottleneck; rerouting.
+SHP-AMD-20261105-0842,2026-11-05,Week 1,Bopal,24,41,1,1,Traffic/Route Congestion,Heavy rain flooded SG Highway underpass causing severe traffic jam; rider stuck 2 hrs.
+SHP-AMD-20261119-1002,2026-11-19,Week 3,Naroda GIDC,24,29,1,1,Traffic/Route Congestion,BRTS corridor diversion near Naroda GIDC caused 45-min transit hold.
+SHP-AMD-20261114-1026,2026-11-14,Week 2,Navrangpura,24,23,0,1,Traffic/Route Congestion,BRTS corridor diversion near Navrangpura caused 45-min transit hold.
+SHP-AMD-20261124-0594,2026-11-24,Week 4,Bopal,24,31,1,1,Address/Contact Issue,Incomplete landmark details for Bopal drop; recipient unreachable on first call.
+SHP-AMD-20261124-0600,2026-11-24,Week 4,Bopal,48,58,1,1,Address/Contact Issue,Incomplete landmark details for Bopal drop; recipient unreachable on first call.
+SHP-AMD-20261103-0362,2026-11-03,Week 1,Satellite,24,37,1,1,Address/Contact Issue,Pin code mismatch between Satellite manifest and gate entry; held for clarification.
+SHP-AMD-20261105-1196,2026-11-05,Week 1,Navrangpura,48,59,1,1,Address/Contact Issue,Gate security refused entry as recipient phone off; unclear flat number in Bopal.
+SHP-AMD-20261103-0510,2026-11-03,Week 1,Prahladnagar,24,23,0,1,Address/Contact Issue,Pin code mismatch between Prahladnagar manifest and gate entry; held for clarification.
+SHP-AMD-20261123-0968,2026-11-23,Week 4,Maninagar,24,27,1,1,Weather/Waterlogging,Heavy downpour in Maninagar sector slowed two-wheeler dispatch.
+SHP-AMD-20261129-0374,2026-11-29,Week 4,Maninagar,24,42,1,1,Weather/Waterlogging,Localized waterlogging near Maninagar underpass; van halted for safety.
+SHP-AMD-20261129-0736,2026-11-29,Week 4,Prahladnagar,24,29,1,1,Weather/Waterlogging,Localized waterlogging near Prahladnagar underpass; van halted for safety.
+SHP-AMD-20261126-0131,2026-11-26,Week 4,Vastrapur,48,59,1,1,Weather/Waterlogging,Stormwater drainage blockage at Vastrapur junction delayed afternoon run.
+SHP-AMD-20261119-0419,2026-11-19,Week 3,Naroda GIDC,24,29,1,1,Weather/Waterlogging,Stormwater drainage blockage at Naroda GIDC junction delayed afternoon run.
+SHP-AMD-20261122-0372,2026-11-22,Week 3,Satellite,24,42,1,1,Hub Sorting Delay,Late linehaul arrival from Sanand hub delayed Satellite morning sortation.
+SHP-AMD-20261106-1073,2026-11-06,Week 1,Naroda GIDC,24,27,1,1,Hub Sorting Delay,Late linehaul arrival from Sanand hub delayed Naroda GIDC morning sortation.
+SHP-AMD-20261102-0483,2026-11-02,Week 1,Satellite,24,38,1,1,Hub Sorting Delay,Parcel missorted at Ahmedabad Central Hub; re-bagged for Satellite afternoon wave.
+SHP-AMD-20261112-0554,2026-11-12,Week 2,Maninagar,24,29,1,1,Hub Sorting Delay,Barcode scan unreadable at Maninagar spoke; manual manifest re-entry required.
+SHP-AMD-20261113-0090,2026-11-13,Week 2,Satellite,24,42,1,1,Hub Sorting Delay,Van battery low near Naroda; parcel re-sorted to evening backup van.
+SHP-AMD-20261104-0074,2026-11-04,Week 1,Prahladnagar,24,28,1,1,Vehicle Breakdown,Delivery van tyre puncture near Prahladnagar; load transferred to backup tempo.
+SHP-AMD-20261121-0571,2026-11-21,Week 3,Naroda GIDC,24,34,1,1,Vehicle Breakdown,EV battery thermal warning on Naroda GIDC route; awaiting replacement rider.
+SHP-AMD-20261124-0655,2026-11-24,Week 4,Satellite,24,33,1,1,Vehicle Breakdown,Minor clutch fault on Satellite feeder van; 70-min recovery delay.
+SHP-AMD-20261125-0316,2026-11-25,Week 4,Bopal,48,60,1,1,Vehicle Breakdown,EV battery thermal warning on Bopal route; awaiting replacement rider.
+SHP-AMD-20261107-0674,2026-11-07,Week 1,Navrangpura,24,42,1,1,Vehicle Breakdown,Delivery van tyre puncture near Navrangpura; load transferred to backup tempo.
+SHP-AMD-20261119-0003,2026-11-19,Week 3,Vastrapur,48,59,1,1,Customer Unavailable,Premises locked at Vastrapur delivery point; recipient requested evening re-attempt.
+SHP-AMD-20261106-1197,2026-11-06,Week 1,Vastrapur,24,29,1,1,Customer Unavailable,Security gate denied entry without prior OTP at Vastrapur complex.
+SHP-AMD-20261106-0364,2026-11-06,Week 1,Satellite,24,38,1,1,Customer Unavailable,Security gate denied entry without prior OTP at Satellite complex.
+SHP-AMD-20261111-0149,2026-11-11,Week 2,Prahladnagar,48,47,0,1,Customer Unavailable,Premises locked at Prahladnagar delivery point; recipient requested evening re-attempt.
+SHP-AMD-20261113-1071,2026-11-13,Week 2,Navrangpura,24,35,1,1,Customer Unavailable,Office closed for local holiday in Navrangpura; parcel returned to hub.
+SHP-AMD-20261113-0477,2026-11-13,Week 2,Satellite,24,18,0,0,None,Delivered on schedule at Satellite hub.
+SHP-AMD-20261123-0317,2026-11-23,Week 4,Maninagar,24,21,0,0,None,Dispatched and POD captured within SLA at Maninagar.
+SHP-AMD-20261106-0305,2026-11-06,Week 1,Vastrapur,24,14,0,0,None,Delivered on schedule at Vastrapur hub.
+SHP-AMD-20261104-0089,2026-11-04,Week 1,SG Highway,24,22,0,0,None,Dispatched and POD captured within SLA at SG Highway.
+SHP-AMD-20261113-0802,2026-11-13,Week 2,Satellite,24,22,0,0,None,Standard transit completed at Satellite.

@@ -140,7 +140,7 @@ class RouteRise2Handler(BaseHTTPRequestHandler):
                 pdf_bytes = pf.read()
             self.send_response(200)
             self.send_header("Content-Type", "application/pdf")
-            self.send_header("Content-Disposition", 'attachment; filename="RouteRise_Exception_Cause_Report.pdf"')
+            self.send_header("Content-Disposition", 'inline; filename="RouteRise_Exception_Cause_Report.pdf"')
             self.send_header("Content-Length", str(len(pdf_bytes)))
             self.end_headers()
             self.wfile.write(pdf_bytes)
@@ -397,7 +397,8 @@ class RouteRise2Handler(BaseHTTPRequestHandler):
 
 
 if __name__ == "__main__":
-    port = 8765
-    server = ThreadingHTTPServer(("127.0.0.1", port), RouteRise2Handler)
-    print(f"RouteRise 2.0 Live Demo running at http://127.0.0.1:{port}")
+    port = int(os.environ.get("PORT", 8765))
+    host = "0.0.0.0" if "PORT" in os.environ else "127.0.0.1"
+    server = ThreadingHTTPServer((host, port), RouteRise2Handler)
+    print(f"RouteRise 2.0 Live Demo running at http://{host}:{port}")
     server.serve_forever()

@@ -6,6 +6,7 @@ import {
   Send, Sparkles, ArrowUpRight, Command, Activity
 } from 'lucide-react';
 import INITIAL_DATA from './data/pipeline_results.json';
+import { PROMPT_ITERATIONS, PROOF_OF_WORK_PROMPTS } from './data/proofOfWorkPrompts';
 
 const HUBS = [
   { id: 'SG Highway', x: 24, y: 34 },
@@ -103,6 +104,8 @@ export default function App() {
   const [generatedReport, setGeneratedReport] = useState('');
   const [customerEmail, setCustomerEmail] = useState('customer.demo@example.com');
   const [hitlApprovedMsg, setHitlApprovedMsg] = useState('');
+  const [selectedPowId, setSelectedPowId] = useState(1);
+  const [copiedPowId, setCopiedPowId] = useState(null);
 
   useEffect(() => {
     const onKey = (e) => {
@@ -831,6 +834,89 @@ export default function App() {
                   <div className="mono" style={{ fontSize: 11, marginTop: 6, background: 'rgba(255,255,255,0.55)', padding: 8, borderRadius: 10 }}>{p.format}</div>
                 </div>
               ))}
+            </div>
+
+            <div className="bento-card" style={{ padding: 22 }}>
+              <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: 12, gap: 12, flexWrap: 'wrap' }}>
+                <div>
+                  <h2 style={{ margin: 0, fontSize: 18 }}>Prompt Iteration &amp; Proof-of-Work Refinement (CO1–CO5)</h2>
+                  <p style={{ margin: '4px 0 0', fontSize: 12.5, color: '#71717A' }}>
+                    Single-variable iteration log (<code className="mono">v1.0 → v1.1 → v1.2</code>) and the 8 structured prompts used to refine RouteRise 2.0.
+                  </p>
+                </div>
+              </div>
+
+              <div style={{ display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: 12, marginBottom: 16 }}>
+                {PROMPT_ITERATIONS.map(it => (
+                  <div key={it.version} style={{ background: '#F8F8FA', border: '1px solid #E4E4E7', borderRadius: 16, padding: 14 }}>
+                    <div style={{ display: 'flex', alignItems: 'center', gap: 8, marginBottom: 6 }}>
+                      <span className="mono" style={{ background: '#18181B', color: '#FDE047', fontWeight: 800, fontSize: 11, padding: '2px 8px', borderRadius: 999 }}>{it.version}</span>
+                      <span style={{ fontWeight: 700, fontSize: 12.5, color: '#18181B' }}>{it.label}</span>
+                    </div>
+                    <div style={{ fontSize: 12, color: '#3F3F46', marginBottom: 4 }}><strong>Variable Changed:</strong> {it.variableChanged}</div>
+                    <div style={{ fontSize: 12, color: '#52525B' }}><strong>Observed Impact:</strong> {it.observedImpact}</div>
+                  </div>
+                ))}
+              </div>
+
+              <div style={{ display: 'flex', gap: 6, flexWrap: 'wrap', marginBottom: 12 }}>
+                {PROOF_OF_WORK_PROMPTS.map(item => {
+                  const active = selectedPowId === item.id;
+                  return (
+                    <button
+                      key={item.id}
+                      type="button"
+                      onClick={() => setSelectedPowId(item.id)}
+                      style={{
+                        border: 'none', borderRadius: 999, padding: '6px 12px', cursor: 'pointer', fontSize: 11.5, fontWeight: 700,
+                        background: active ? '#18181B' : '#F4F4F5',
+                        color: active ? '#FDE047' : '#18181B'
+                      }}
+                    >
+                      {item.shortLabel}
+                    </button>
+                  );
+                })}
+              </div>
+
+              {(() => {
+                const currentPow = PROOF_OF_WORK_PROMPTS.find(p => p.id === selectedPowId) || PROOF_OF_WORK_PROMPTS[0];
+                return (
+                  <div style={{ background: '#18181B', color: '#FAFAFA', borderRadius: 18, padding: 16 }}>
+                    <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'flex-start', gap: 12, marginBottom: 10, flexWrap: 'wrap' }}>
+                      <div>
+                        <div style={{ fontWeight: 800, fontSize: 14, color: '#FDE047' }}>{currentPow.title}</div>
+                        <div style={{ fontSize: 12, color: '#A1A1AA', marginTop: 2 }}>{currentPow.syllabus}</div>
+                      </div>
+                      <button
+                        type="button"
+                        onClick={() => {
+                          if (navigator.clipboard && navigator.clipboard.writeText) {
+                            navigator.clipboard.writeText(currentPow.prompt);
+                          }
+                          setCopiedPowId(currentPow.id);
+                          setTimeout(() => setCopiedPowId(null), 1800);
+                        }}
+                        style={{
+                          border: 'none', borderRadius: 999, padding: '6px 14px', cursor: 'pointer', fontSize: 11.5, fontWeight: 800,
+                          background: copiedPowId === currentPow.id ? '#10B981' : '#FDE047',
+                          color: '#18181B'
+                        }}
+                      >
+                        {copiedPowId === currentPow.id ? 'Copied!' : 'Copy Prompt'}
+                      </button>
+                    </div>
+                    <pre className="mono" style={{
+                      margin: 0, whiteSpace: 'pre-wrap', wordBreak: 'break-word',
+                      fontSize: 11.5, lineHeight: 1.5, color: '#E4E4E7',
+                      background: 'rgba(255,255,255,0.05)', padding: 12, borderRadius: 12,
+                      maxHeight: 280, overflowY: 'auto'
+                    }}>
+                      {currentPow.prompt}
+                    </pre>
+                  </div>
+                );
+              })()}
             </div>
 
             <div className="bento-card" style={{ padding: 20 }}>
