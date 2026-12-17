@@ -1,11 +1,14 @@
 # RouteRise 2.0 — Zero-Trust Shipment Exception & Customer Update Workflow
 
 **Case Study #125 (Variant E)** • **ITM Skills University — School of Future Tech**  
-**Student:** Aaroh Wankhade (`150096726175`) • **Batch:** B.Tech CSE 2025–2029 (Semester II) • **Course:** AI Tools & Prompt Engineering
+**Student:** Aaroh Wankhade (`150096726175`) • **Batch:** B.Tech CSE 2025–2029 (Semester II) • **Course:** AI Tools & Prompt Engineering  
+**Live Demo:** **[https://route-rise.onrender.com/](https://route-rise.onrender.com/)**
 
 ---
 
 ## Live Command Center Preview
+
+🔗 **Try the Live App:** **[https://route-rise.onrender.com/](https://route-rise.onrender.com/)**
 
 ![RouteRise 2.0 Command Center](data/ui_map_preview.png)
 
